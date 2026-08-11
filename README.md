@@ -1,4 +1,5 @@
-# Excel-dashboard
+#Automate form activity 
+It automate the charts when new data is added to the google form responses 
 google form link:-
 <br>
 https://docs.google.com/forms/d/e/1FAIpQLSfIwWjrnyEFe0Y9oKPAQLazrBk3I2GrPFXSea0qGmg-msLztA/viewform
